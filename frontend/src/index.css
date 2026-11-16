@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #e2e8f0;
+  background-color: #020817;
+  font-family: Inter, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(139, 92, 246, 0.2), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(34, 211, 238, 0.3), transparent 26%),
+    #020817;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@layer components {
+  .glass-card {
+    @apply rounded-3xl border border-slate-800/90 bg-slate-900/70 shadow-[0_20px_80px_rgba(15,23,42,0.9)] backdrop-blur-xl;
+  }
+
+  .pill {
+    @apply inline-flex items-center rounded-full border border-violet-500/30 bg-violet-500/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.25em] text-violet-200;
+  }
+
+  .primary-btn {
+    @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-violet-500 via-indigo-500 to-cyan-400 px-5 py-3 font-semibold text-slate-950 transition duration-200 hover:opacity-90;
+  }
+
+  .secondary-btn {
+    @apply inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-900/80 px-5 py-3 font-semibold text-slate-100 transition duration-200 hover:border-slate-500 hover:bg-slate-800;
+  }
+}
