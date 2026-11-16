@@ -1,6 +1,36 @@
+
+# Node dependencies
 node_modules/
+
+# Hardhat generated files
 artifacts/
 cache/
-types/
+coverage/
+typechain-types/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.mnemonic
+keystore.json
+
+# Hardhat Ignition deployment data
 ignition/deployments/
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript build output
+*.tsbuildinfo
+
+# Local configuration
+*.local
