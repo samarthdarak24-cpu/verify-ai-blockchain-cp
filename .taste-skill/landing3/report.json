@@ -1,0 +1,2001 @@
+{
+ "url": "http://localhost:4173/",
+ "at": "2026-12-01T18:12:02.329Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    1,
+    1,
+    1,
+    0.95,
+    0.98
+   ],
+   "motion": {
+    "elements": 20,
+    "css": 0,
+    "transitions": 20,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 4488,
+     "screens": 5,
+     "words": 479,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 6,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 4,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Prove where it came from.",
+     "words": 5,
+     "chars": 25,
+     "lines": 2,
+     "size": 74.9,
+     "vw": 5.2,
+     "font": "Schibsted Grotesk",
+     "weight": 800,
+     "tracking": -0.05,
+     "leading": 0.94,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.37,
+     "top": 92,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Prove where it came from.",
+     "words": 5,
+     "lines": 2,
+     "size": 74.9,
+     "font": "Schibsted Grotesk"
+    },
+    "headings": [
+     {
+      "text": "Prove where it came from.",
+      "words": 5,
+      "chars": 25,
+      "lines": 2,
+      "size": 74.9,
+      "vw": 5.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 0.94,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 92,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A fingerprint, a claim, a permanent seal.",
+      "words": 7,
+      "chars": 41,
+      "lines": 2,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 1002,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "The registry is already running.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 2675,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.2,
+      "top": 2944,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.2,
+      "top": 2944,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.2,
+      "top": 2944,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.2,
+      "top": 2944,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions this answers.",
+      "words": 3,
+      "chars": 23,
+      "lines": 1,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 3162,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Your work has an origin. Seal it.",
+      "words": 7,
+      "chars": 33,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.055,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 3916,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "VerifyAI",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 115.2,
+      "vw": 8,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 0.82,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 4356,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Schibsted Grotesk",
+       "share": 0.95,
+       "mono": false
+      },
+      {
+       "family": "Geist Mono",
+       "share": 0.05,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      43,
+      72,
+      75,
+      115
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Schibsted Grotesk",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 11.4
+     },
+     "measureChars": 73,
+     "max": {
+      "size": 115.2,
+      "vw": 8,
+      "font": "Schibsted Grotesk",
+      "text": "VerifyAI"
+     },
+     "monoShare": 0.05,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Geist Mono"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.03,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#111111",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#8d6f5a",
+       "top": 411,
+       "hsl": {
+        "h": 25,
+        "s": 0.22,
+        "l": 0.45
+       }
+      },
+      {
+       "color": "#a08672",
+       "top": 3844,
+       "hsl": {
+        "h": 26,
+        "s": 0.19,
+        "l": 0.54
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#8f8f8f",
+       "share": 0.3
+      },
+      {
+       "color": "#c9c9c9",
+       "share": 0.25
+      },
+      {
+       "color": "#f2f2f2",
+       "share": 0.24
+      },
+      {
+       "color": "#d8d8d8",
+       "share": 0.07
+      },
+      {
+       "color": "#111111",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#a08672",
+      "hsl": {
+       "h": 26,
+       "s": 0.19,
+       "l": 0.54
+      },
+      "fg": "#111111"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 5,
+     "radius": 2,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Get started",
+      "Start verifying",
+      "See how it works",
+      "Check the registry",
+      "Sign in to register"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 3,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 7,
+     "boxRadius": 6,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 4,
+     "fixed": false,
+     "height": 92,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "geist mono",
+     "schibsted grotesk"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 4488,
+    "margins": {
+     "left": 40,
+     "right": 40
+    },
+    "sections": [
+     {
+      "sel": "section.shell.hero",
+      "tag": "section",
+      "top": 92,
+      "height": 760,
+      "words": 79,
+      "media": 0,
+      "middle": 157,
+      "heading": null,
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#how-it-works.shell.block",
+      "tag": "section",
+      "top": 852,
+      "height": 1673,
+      "words": 157,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A fingerprint, a claim, a permanent seal.",
+       "size": 43,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 462,
+      "textLeft": 40,
+      "textRight": 462,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#registry.shell.block",
+      "tag": "section",
+      "top": 2525,
+      "height": 487,
+      "words": 28,
+      "media": 0,
+      "middle": 273,
+      "heading": {
+       "text": "The registry is already running.",
+       "size": 43,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 262,
+      "textLeft": 40,
+      "textRight": 262,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.shell.block",
+      "tag": "section",
+      "top": 3012,
+      "height": 682,
+      "words": 160,
+      "media": 0,
+      "middle": 155,
+      "heading": {
+       "text": "Questions this answers.",
+       "size": 43,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 62,
+      "textLeft": 40,
+      "textRight": 62,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.shell.closing",
+      "tag": "section",
+      "top": 3694,
+      "height": 662,
+      "words": 30,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Your work has an origin. Seal it.",
+       "size": 72,
+       "tag": "h2"
+      },
+      "left": 96,
+      "right": 794,
+      "textLeft": 96,
+      "textRight": 794,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.shell",
+      "tag": "footer",
+      "top": 4356,
+      "height": 132,
+      "words": 9,
+      "media": 0,
+      "middle": 984,
+      "heading": null,
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Prove where it came from.",
+      "size": 75,
+      "top": 92,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 15
+     },
+     {
+      "x": 440,
+      "n": 3
+     },
+     {
+      "x": 96,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 20,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.24,
+    "voidBox": {
+     "x": 0,
+     "y": 420,
+     "w": 660,
+     "h": 480
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    1,
+    1,
+    1,
+    0.93,
+    0.94
+   ],
+   "motion": {
+    "elements": 20,
+    "css": 0,
+    "transitions": 20,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 4446,
+     "screens": 4.3,
+     "words": 471,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 6,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 6,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Prove where it came from.",
+     "words": 5,
+     "chars": 25,
+     "lines": 2,
+     "size": 76.8,
+     "vw": 10,
+     "font": "Schibsted Grotesk",
+     "weight": 800,
+     "tracking": -0.05,
+     "leading": 0.94,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.77,
+     "top": 36,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Prove where it came from.",
+     "words": 5,
+     "lines": 2,
+     "size": 76.8,
+     "font": "Schibsted Grotesk"
+    },
+    "headings": [
+     {
+      "text": "Prove where it came from.",
+      "words": 5,
+      "chars": 25,
+      "lines": 2,
+      "size": 76.8,
+      "vw": 10,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 0.94,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.77,
+      "top": 36,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A fingerprint, a claim, a permanent seal.",
+      "words": 7,
+      "chars": 41,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 951,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "The registry is already running.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 2644,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 2883,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.41,
+      "top": 2883,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 3003,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.41,
+      "top": 3003,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions this answers.",
+      "words": 3,
+      "chars": 23,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 3221,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Your work has an origin. Seal it.",
+      "words": 7,
+      "chars": 33,
+      "lines": 2,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.055,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 4101,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "VerifyAI",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 61.4,
+      "vw": 8,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 0.82,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 4357,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Schibsted Grotesk",
+       "share": 0.95,
+       "mono": false
+      },
+      {
+       "family": "Geist Mono",
+       "share": 0.05,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      30,
+      38,
+      61,
+      77
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Schibsted Grotesk",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 11.4
+     },
+     "measureChars": 73,
+     "max": {
+      "size": 76.8,
+      "vw": 10,
+      "font": "Schibsted Grotesk",
+      "text": "Prove where it came from."
+     },
+     "monoShare": 0.05,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Geist Mono"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.03,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#111111",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#8d6f5a",
+       "top": 393,
+       "hsl": {
+        "h": 25,
+        "s": 0.22,
+        "l": 0.45
+       }
+      },
+      {
+       "color": "#141414",
+       "top": 449,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.08
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#8f8f8f",
+       "share": 0.29
+      },
+      {
+       "color": "#c9c9c9",
+       "share": 0.25
+      },
+      {
+       "color": "#f2f2f2",
+       "share": 0.25
+      },
+      {
+       "color": "#d8d8d8",
+       "share": 0.07
+      },
+      {
+       "color": "#111111",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#a08672",
+      "hsl": {
+       "h": 26,
+       "s": 0.19,
+       "l": 0.54
+      },
+      "fg": "#111111"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 5,
+     "radius": 2,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Get started",
+      "Start verifying",
+      "See how it works",
+      "Check the registry",
+      "Sign in to register"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 3,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 7,
+     "boxRadius": 6,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 36,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "geist mono",
+     "schibsted grotesk"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 4446,
+    "margins": {
+     "left": 20,
+     "right": 36
+    },
+    "sections": [
+     {
+      "sel": "section.shell.hero",
+      "tag": "section",
+      "top": 36,
+      "height": 765,
+      "words": 75,
+      "media": 0,
+      "middle": 68,
+      "heading": null,
+      "left": 20,
+      "right": 38,
+      "textLeft": 20,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#how-it-works.shell.block",
+      "tag": "section",
+      "top": 801,
+      "height": 1694,
+      "words": 157,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A fingerprint, a claim, a permanent seal.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 201,
+      "textLeft": 20,
+      "textRight": 201,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#registry.shell.block",
+      "tag": "section",
+      "top": 2494,
+      "height": 577,
+      "words": 28,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "The registry is already running.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 261,
+      "textLeft": 20,
+      "textRight": 261,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.shell.block",
+      "tag": "section",
+      "top": 3071,
+      "height": 986,
+      "words": 160,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Questions this answers.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 42,
+      "textLeft": 20,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.shell.closing",
+      "tag": "section",
+      "top": 4057,
+      "height": 300,
+      "words": 30,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Your work has an origin. Seal it.",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 44,
+      "right": 309,
+      "textLeft": 44,
+      "textRight": 309,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Prove where it came from.",
+      "size": 77,
+      "top": 36,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 18
+     },
+     {
+      "x": 44,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 20,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    1,
+    1,
+    1,
+    1,
+    0.9,
+    0.98
+   ],
+   "motion": {
+    "elements": 20,
+    "css": 0,
+    "transitions": 20,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 4866,
+     "screens": 5.8,
+     "words": 471,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 6,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 6,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Prove where it came from.",
+     "words": 5,
+     "chars": 25,
+     "lines": 2,
+     "size": 39,
+     "vw": 10,
+     "font": "Schibsted Grotesk",
+     "weight": 800,
+     "tracking": -0.05,
+     "leading": 0.94,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.77,
+     "top": 36,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Prove where it came from.",
+     "words": 5,
+     "lines": 2,
+     "size": 39,
+     "font": "Schibsted Grotesk"
+    },
+    "headings": [
+     {
+      "text": "Prove where it came from.",
+      "words": 5,
+      "chars": 25,
+      "lines": 2,
+      "size": 39,
+      "vw": 10,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 0.94,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 36,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A fingerprint, a claim, a permanent seal.",
+      "words": 7,
+      "chars": 41,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 935,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "The registry is already running.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 2847,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 3108,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.32,
+      "top": 3108,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 3228,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.32,
+      "top": 3228,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions this answers.",
+      "words": 3,
+      "chars": 23,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 3446,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Your work has an origin. Seal it.",
+      "words": 7,
+      "chars": 33,
+      "lines": 2,
+      "size": 38,
+      "vw": 9.7,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.055,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 4489,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "VerifyAI",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 56,
+      "vw": 14.4,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.07,
+      "leading": 0.82,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4766,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Schibsted Grotesk",
+       "share": 0.95,
+       "mono": false
+      },
+      {
+       "family": "Geist Mono",
+       "share": 0.05,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      30,
+      38,
+      39,
+      56
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Schibsted Grotesk",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 11.4
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 56,
+      "vw": 14.4,
+      "font": "Schibsted Grotesk",
+      "text": "VerifyAI"
+     },
+     "monoShare": 0.05,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Geist Mono"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.03,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#111111",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#8d6f5a",
+       "top": 344,
+       "hsl": {
+        "h": 25,
+        "s": 0.22,
+        "l": 0.45
+       }
+      },
+      {
+       "color": "#141414",
+       "top": 400,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.08
+       }
+      },
+      {
+       "color": "#a08672",
+       "top": 4445,
+       "hsl": {
+        "h": 26,
+        "s": 0.19,
+        "l": 0.54
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#8f8f8f",
+       "share": 0.29
+      },
+      {
+       "color": "#c9c9c9",
+       "share": 0.25
+      },
+      {
+       "color": "#f2f2f2",
+       "share": 0.25
+      },
+      {
+       "color": "#d8d8d8",
+       "share": 0.07
+      },
+      {
+       "color": "#111111",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#a08672",
+      "hsl": {
+       "h": 26,
+       "s": 0.19,
+       "l": 0.54
+      },
+      "fg": "#111111"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 5,
+     "radius": 2,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Get started",
+      "Start verifying",
+      "See how it works",
+      "Check the registry",
+      "Sign in to register"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 3,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 9,
+     "boxRadius": 6,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 36,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "geist mono",
+     "schibsted grotesk"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 4866,
+    "margins": {
+     "left": 20,
+     "right": 23
+    },
+    "sections": [
+     {
+      "sel": "section.shell.hero",
+      "tag": "section",
+      "top": 36,
+      "height": 749,
+      "words": 75,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 38,
+      "textLeft": 20,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#how-it-works.shell.block",
+      "tag": "section",
+      "top": 785,
+      "height": 1913,
+      "words": 157,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A fingerprint, a claim, a permanent seal.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 42,
+      "textLeft": 20,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#registry.shell.block",
+      "tag": "section",
+      "top": 2697,
+      "height": 599,
+      "words": 28,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "The registry is already running.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 64,
+      "textLeft": 20,
+      "textRight": 64,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.shell.block",
+      "tag": "section",
+      "top": 3296,
+      "height": 1149,
+      "words": 160,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Questions this answers.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 22,
+      "textLeft": 20,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.shell.closing",
+      "tag": "section",
+      "top": 4445,
+      "height": 320,
+      "words": 30,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Your work has an origin. Seal it.",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 44,
+      "right": 44,
+      "textLeft": 44,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Prove where it came from.",
+      "size": 39,
+      "top": 36,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 18
+     },
+     {
+      "x": 44,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 20,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "11 different font sizes (13, 14, 15, 16, 17, 19, 20, 43, 72, 75, 115).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-real-pictures",
+   "width": 1440,
+   "message": "Only 0 real photograph(s) or clip(s); the rest are interface fragments.",
+   "fix": "Add two or more real pictures of the customer's world from scripts/assets.mjs, not stock of people at laptops."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 768,
+   "message": "The margins differ: 20px on the left, 36px on the right, at 768px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\darak\\Downloads\\blockchain cp\\VerifyAI\\.taste-skill\\landing3\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\darak\\Downloads\\blockchain cp\\VerifyAI\\.taste-skill\\landing3\\desktop-page-01.jpg",
+    "C:\\Users\\darak\\Downloads\\blockchain cp\\VerifyAI\\.taste-skill\\landing3\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\darak\\Downloads\\blockchain cp\\VerifyAI\\.taste-skill\\landing3\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\darak\\Downloads\\blockchain cp\\VerifyAI\\.taste-skill\\landing3\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\darak\\Downloads\\blockchain cp\\VerifyAI\\.taste-skill\\landing3\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\darak\\Downloads\\blockchain cp\\VerifyAI\\.taste-skill\\landing3\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
