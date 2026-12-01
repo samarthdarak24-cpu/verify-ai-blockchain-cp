@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react'
 import { api, sha256Bytes, shortHash, type ProvenanceRecord, type Stats } from './api'
-import { readContractAt, readRecord } from './web3'
+import { readContractAt, readRecord, readStats } from './web3'
 import { CONTRACT_ADDRESS, PUBLIC_MODE } from './config'
 
 type CheckState = { kind: 'idle' | 'checking' | 'found' | 'missing'; record?: ProvenanceRecord; error?: string }
@@ -129,7 +129,22 @@ export default function Landing({ onNavigate }: { onNavigate: (route: string) =>
   const stageRef = useRef<HTMLDivElement | null>(null)
 
   useEffect(() => {
-    api.stats().then(setStats).catch(() => undefined)
+    let active = true
+    if (PUBLIC_MODE) {
+      // No API in the public build: the headline numbers come straight from Sepolia.
+      if (!CONTRACT_ADDRESS) return
+      readStats(readContractAt(CONTRACT_ADDRESS))
+        .then((next) => {
+          if (!active) return
+          setStats({ ...next, contract: CONTRACT_ADDRESS })
+        })
+        .catch(() => undefined)
+      return () => { active = false }
+    }
+    api.stats()
+      .then((next) => { if (active) setStats(next) })
+      .catch(() => undefined)
+    return () => { active = false }
   }, [])
 
   useEffect(() => {
