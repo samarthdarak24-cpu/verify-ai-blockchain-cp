@@ -3,8 +3,9 @@ import {
   api, formatDate, sha256Bytes, sha256Text, shortHash,
   type Category, type Health, type ProvenanceRecord, type Report, type Stats, type User,
 } from './api'
+import Web3Panel from './Web3Panel'
 
-type View = 'overview' | 'register' | 'verify' | 'records' | 'mine' | 'settings'
+type View = 'overview' | 'register' | 'verify' | 'records' | 'mine' | 'settings' | 'web3'
 
 const NAV: Array<{ id: View; label: string; icon: string }> = [
   { id: 'overview', label: 'Overview', icon: 'grid' },
@@ -13,6 +14,7 @@ const NAV: Array<{ id: View; label: string; icon: string }> = [
   { id: 'records', label: 'Provenance records', icon: 'list' },
   { id: 'mine', label: 'My registrations', icon: 'user' },
   { id: 'settings', label: 'Settings', icon: 'gear' },
+  { id: 'web3', label: 'Web3 wallet', icon: 'wallet' },
 ]
 
 function Icon({ name }: { name: string }) {
@@ -23,6 +25,7 @@ function Icon({ name }: { name: string }) {
     list: <><path d="M8 6h13M8 12h13M8 18h13" /><circle cx="4" cy="6" r="1" /><circle cx="4" cy="12" r="1" /><circle cx="4" cy="18" r="1" /></>,
     user: <><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" /></>,
     gear: <><circle cx="12" cy="12" r="3" /><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.1 2.1m10 10 2.1 2.1m0-14.2-2.1 2.1m-10 10-2.1 2.1" /></>,
+    wallet: <><rect x="3" y="6" width="18" height="13" rx="2" /><path d="M3 10h18M16 15h2" /></>,
   }
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
@@ -426,16 +429,35 @@ export default function Workspace({ initialView, user, stats, health, onSignOut,
   const [alert, setAlert] = useState<{ text: string; kind: 'ok' | 'err' } | null>(null)
   const [menuOpen, setMenuOpen] = useState(false)
 
+  const fetchAll = useCallback(
+    () => Promise.all([api.records(), api.myRecords(), api.reports()]),
+    [],
+  )
+
   const load = useCallback(async () => {
     try {
-      const [all, own, filed] = await Promise.all([api.records(), api.myRecords(), api.reports()])
+      const [all, own, filed] = await fetchAll()
       setRecords(all); setMine(own); setReports(filed)
     } catch (error) {
       setAlert({ text: error instanceof Error ? error.message : 'Could not load registry data.', kind: 'err' })
     }
-  }, [])
+  }, [fetchAll])
 
-  useEffect(() => { void load() }, [load])
+  // Initial fetch. State is applied inside the promise callbacks, never
+  // synchronously during the effect body.
+  useEffect(() => {
+    let active = true
+    fetchAll()
+      .then(([all, own, filed]) => {
+        if (!active) return
+        setRecords(all); setMine(own); setReports(filed)
+      })
+      .catch((error: unknown) => {
+        if (!active) return
+        setAlert({ text: error instanceof Error ? error.message : 'Could not load registry data.', kind: 'err' })
+      })
+    return () => { active = false }
+  }, [fetchAll])
 
   const notify = (text: string, kind: 'ok' | 'err') => {
     setAlert({ text, kind })
@@ -485,6 +507,7 @@ export default function Workspace({ initialView, user, stats, health, onSignOut,
           {view === 'records' && <><div className="title-row"><div><h1>Provenance records</h1><p className="finding">Every content fingerprint and provenance declaration sealed on this chain.</p></div></div><section className="card"><RecordsTable records={records} /></section></>}
           {view === 'mine' && <><div className="title-row"><div><h1>My registrations</h1><p className="finding">Records created by your wallet, {user?.shortAddress ?? '—'}.</p></div></div><section className="card"><RecordsTable records={mine} /></section></>}
           {view === 'settings' && <Settings user={user} health={health} reports={reports} onSignOut={onSignOut} />}
+          {view === 'web3' && <Web3Panel />}
         </div>
       </div>
     </div>

@@ -2,6 +2,11 @@
   "name": "contracts-project",
   "version": "1.0.0",
   "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node --port 8545"
+  },
   "devDependencies": {
     "@nomicfoundation/hardhat-ethers": "^4.2.0",
     "@nomicfoundation/hardhat-ignition": "^3.1.8",

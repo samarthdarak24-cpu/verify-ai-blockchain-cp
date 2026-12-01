@@ -1,0 +1,282 @@
+[
+  {
+    "section": "P1",
+    "test": "chainId",
+    "result": "11155111",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P1",
+    "test": "bytecode present",
+    "result": "15512 bytes",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P1",
+    "test": "owner",
+    "result": "0x724502C63131a60474C500CF8AF78C7049D7c14E",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P1",
+    "test": "six active models",
+    "result": "GPT, Gemini, Claude, Stable Diffusion, Midjourney, Other",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P1",
+    "test": "getStats",
+    "result": "total=1 ai=0 assisted=0 human=1 active=1 disputed=0 revoked=0",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P1",
+    "test": "reportCount",
+    "result": "0",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P1",
+    "test": "Registered events",
+    "result": "1",
+    "status": "PASS",
+    "evidence": "blocks 12252304..12252582"
+  },
+  {
+    "section": "P1",
+    "test": "record",
+    "result": "0x724502C63131a60474C500CF8AF78C7049D7c14E",
+    "status": "PASS",
+    "evidence": "hash=0xd29e08f3a52051803e8625b70f7a323a4a75c56156545e0b2e4b357d1d4391c7 category=2 block=12252441 tx=0x369a19536431358a7d44749ec9c76cfb3d384215432684eff221e953f68a1e35"
+  },
+  {
+    "section": "P1",
+    "test": "ReportFiled events",
+    "result": "0",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "SHA-256 length/format",
+    "result": "64 hex chars",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "unique hash exists()",
+    "result": "false",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "HUMAN_CREATED valid",
+    "result": "accepted",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "AI_GENERATED valid",
+    "result": "accepted",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "AI_ASSISTED valid",
+    "result": "accepted",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "AI_GENERATED no model",
+    "result": "AIRecordMustHaveModel()",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "HUMAN with model",
+    "result": "HumanCreatedMustHaveNoModel()",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "unknown model",
+    "result": "ModelNotActive(Midjourney v6.1)",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "empty title",
+    "result": "EmptyTitle()",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "81-byte title",
+    "result": "TitleTooLong(81)",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "zero hash",
+    "result": "ZeroHash()",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "duplicate hash",
+    "result": "AlreadyRegistered(0xd29e08f3a52051803e8625b70f7a323a4a75c56156545e0b2e4b357d1d4391c7)",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "invalid parent",
+    "result": "InvalidParent(0xc899e6317d6f734001b423946a9de8856ac4ccf7c47fce987048724ccb2187bd)",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P2",
+    "test": "valid parent",
+    "result": "accepted",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P3",
+    "test": "original hash verification",
+    "result": "First Sepolia Registration",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P3",
+    "test": "fields",
+    "result": "{\"title\":\"First Sepolia Registration\",\"category\":\"2\",\"model\":\"\",\"modelVersion\":\"\",\"creator\":\"0x724502C63131a60474C500CF8AF78C7049D7c14E\",\"timestamp\":1796156604,\"status\":\"0\"}",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P3",
+    "test": "modified text hash",
+    "result": "0xa9f6fd010205f7a785baf298f6fc1b8bcaeeb48eb295ee741fb5699ed1c51379",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P3",
+    "test": "image avalanche",
+    "result": "0x1c54114f16 vs 0x7b89be09b3",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P3",
+    "test": "non-existent hash",
+    "result": "random 32-byte not found",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P3",
+    "test": "tx hash vs content hash",
+    "result": "tx=0x369a19536431 content=0xd29e08f3a520",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P5",
+    "test": "setStatus by non-owner",
+    "result": "OwnableUnauthorizedAccount(0x70997970C51812dc3A010C7d01b50e0d17dc79C8)",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P5",
+    "test": "resolveReport by non-owner",
+    "result": "OwnableUnauthorizedAccount(0x70997970C51812dc3A010C7d01b50e0d17dc79C8)",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P5",
+    "test": "addModel by non-owner",
+    "result": "OwnableUnauthorizedAccount(0x70997970C51812dc3A010C7d01b50e0d17dc79C8)",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P5",
+    "test": "deactivateModel by non-owner",
+    "result": "OwnableUnauthorizedAccount(0x70997970C51812dc3A010C7d01b50e0d17dc79C8)",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P5",
+    "test": "renounceOwnership disabled",
+    "result": "RenounceDisabled()",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P5",
+    "test": "pendingOwner empty",
+    "result": "0x0000000000000000000000000000000000000000",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P6",
+    "test": "getRecords([])",
+    "result": "0",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P6",
+    "test": "getReports(0,10)",
+    "result": "0",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P6",
+    "test": "getCreatorRecords",
+    "result": "1",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P6",
+    "test": "getChildren",
+    "result": "0",
+    "status": "PASS",
+    "evidence": ""
+  },
+  {
+    "section": "P6",
+    "test": "block timestamp",
+    "result": "2026-12-01T20:23:24.000Z",
+    "status": "PASS",
+    "evidence": ""
+  }
+]

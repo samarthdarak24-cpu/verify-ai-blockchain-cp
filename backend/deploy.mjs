@@ -16,8 +16,9 @@ async function main() {
   const provider = new JsonRpcProvider(RPC)
   const deployer = new Wallet(DEPLOYER_KEY, provider)
 
+  const force = process.argv.includes('--force')
   const existing = JSON.parse(fs.readFileSync(deploymentPath, 'utf8'))
-  if (existing.address) {
+  if (existing.address && !force) {
     const code = await provider.getCode(existing.address)
     if (code !== '0x') {
       console.log(`Already deployed: ${existing.address}`)

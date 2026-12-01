@@ -1,0 +1,20 @@
+{
+  "name": "verifyai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "On-chain provenance registry — local chain, REST API and React frontend",
+  "scripts": {
+    "setup": "node scripts/start.mjs --setup-only",
+    "start": "node scripts/start.mjs",
+    "test": "npm --prefix contracts run test",
+    "compile": "npm --prefix contracts run compile",
+    "deploy": "npm --prefix backend run deploy",
+    "deploy:sepolia": "node backend/deploy-sepolia.mjs",
+    "api": "npm --prefix backend start",
+    "dev": "npm --prefix frontend run dev -- --host 0.0.0.0",
+    "build": "npm --prefix frontend run build",
+    "build:public": "npm --prefix frontend run build:public",
+    "reset": "node scripts/reset.mjs"
+  }
+}

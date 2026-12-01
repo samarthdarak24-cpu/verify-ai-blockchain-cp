@@ -17,7 +17,7 @@ import {
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const root = path.resolve(here, '..')
-const deployment = JSON.parse(fs.readFileSync(path.join(here, 'deployment.json'), 'utf8'))
+let deployment = JSON.parse(fs.readFileSync(path.join(here, 'deployment.json'), 'utf8'))
 const artifact = JSON.parse(
   fs.readFileSync(path.join(root, 'contracts', 'artifacts', 'contracts', 'VerifyAIRegistry.sol', 'VerifyAIRegistry.json'), 'utf8'),
 )
@@ -29,8 +29,15 @@ const PORT = Number(process.env.PORT ?? 3001)
 
 const provider = new JsonRpcProvider(RPC)
 const deployer = new Wallet(DEPLOYER_KEY, provider)
-const registry = new Contract(deployment.address, artifact.abi, provider)
-const registryAdmin = new Contract(deployment.address, artifact.abi, deployer)
+let registry = new Contract(deployment.address, artifact.abi, provider)
+let registryAdmin = new Contract(deployment.address, artifact.abi, deployer)
+
+function reloadDeployment() {
+  deployment = JSON.parse(fs.readFileSync(path.join(here, 'deployment.json'), 'utf8'))
+  registry = new Contract(deployment.address, artifact.abi, provider)
+  registryAdmin = new Contract(deployment.address, artifact.abi, deployer)
+  return deployment
+}
 
 const sessions = new Map()
 const users = new Map()
@@ -41,6 +48,74 @@ const STATUS_LABEL = ['Active', 'Disputed', 'Revoked']
 
 function sha256Hex(value) {
   return '0x' + createHash('sha256').update(value).digest('hex')
+}
+
+/**
+ * Human-readable text for every custom error the registry can revert with.
+ * The ABI is the single source of truth: reverts are decoded, never regex-matched
+ * against ethers' generic "unknown custom error" text.
+ */
+const REVERT_HINTS = {
+  AlreadyRegistered: 'this file hash already has a provenance record',
+  ZeroHash: 'the file hash cannot be all zeroes',
+  EmptyTitle: 'a title is required',
+  TitleTooLong: 'the title must be 80 UTF-8 bytes or fewer',
+  ModelNotActive: 'that model is not active in the registry',
+  AIRecordMustHaveModel: 'AI-generated and AI-assisted records must name a model',
+  HumanCreatedMustHaveNoModel: 'human-created records must not name an AI model',
+  InvalidParent: 'the parent hash does not point to an existing record',
+  NotParentCreator: 'only the parent record creator can derive from it',
+  ParentRevoked: 'the parent record has been revoked',
+  RecordNotFound: 'no record exists for that hash',
+  NotCreator: 'only the record creator can do that',
+  NotAuthorized: 'the connected wallet is not authorised for that action',
+  AlreadyRevoked: 'that record is already revoked',
+  AlreadyDisputed: 'that record is already disputed',
+  NotDisputed: 'that record is not currently disputed',
+  EmptyReason: 'a report reason is required',
+  ReasonTooLong: 'the report reason is too long',
+  ModelAlreadyKnown: 'that model is already registered',
+  ModelUnknown: 'that model is not registered',
+  OwnerCannotBeZero: 'the owner address cannot be the zero address',
+}
+
+const contractInterface = new ethers.Interface(artifact.abi)
+
+/** Pulls revert payloads out of the several shapes ethers v6 nests them in. */
+function decodeRevert(error) {
+  const candidates = [
+    error?.data,
+    error?.info?.error?.data,
+    error?.error?.data,
+    error?.revert?.data,
+    error?.error?.error?.data,
+    error?.info?.error?.data?.data,
+  ]
+  for (const data of candidates) {
+    if (typeof data !== 'string' || !data.startsWith('0x') || data.length < 10) continue
+    try {
+      const parsed = contractInterface.parseError(data)
+      if (parsed) return parsed
+    } catch { /* not this payload, keep looking */ }
+  }
+  return null
+}
+
+/** Sends the correct status code for a contract revert instead of a blanket 500. */
+function sendContractError(res, error, fallback = 'The registry rejected that request.') {
+  const parsed = decodeRevert(error)
+  if (parsed) {
+    const args = parsed.args?.length ? ` (${parsed.args.map((v) => String(v)).join(', ')})` : ''
+    const hint = REVERT_HINTS[parsed.name]
+    return res.status(409).json({
+      error: hint ? `${hint.charAt(0).toUpperCase()}${hint.slice(1)}.` : `${parsed.name}${args}`,
+      code: parsed.name,
+      args: parsed.args?.map((v) => String(v)) ?? [],
+    })
+  }
+  const message = error?.shortMessage ?? error?.reason ?? error?.message ?? fallback
+  const known = /AlreadyRegistered|ModelNotActive|ZeroHash|EmptyTitle|TitleTooLong|InvalidParent|NotParentCreator|ParentRevoked|NotCreator|RecordNotFound/i.test(message)
+  return res.status(known ? 409 : 500).json({ error: message })
 }
 
 function shortAddress(address) {
@@ -314,9 +389,7 @@ app.post('/api/records', requireAuth, async (req, res) => {
       record: normalizeRecord(fileHash, await registry.getRecord(fileHash)),
     })
   } catch (error) {
-    const message = error.shortMessage ?? error.reason ?? error.message
-    const known = /AlreadyRegistered|ModelNotActive|ZeroHash|EmptyTitle|TitleTooLong|InvalidParent|NotParentCreator|ParentRevoked/i.test(message)
-    res.status(known ? 409 : 500).json({ error: message })
+    sendContractError(res, error)
   }
 })
 
@@ -352,7 +425,7 @@ app.post('/api/reports', requireAuth, async (req, res) => {
     await tx.wait()
     res.status(201).json({ ok: true, txHash: tx.hash })
   } catch (error) {
-    res.status(500).json({ error: error.shortMessage ?? error.message })
+    sendContractError(res, error)
   }
 })
 
@@ -385,6 +458,16 @@ app.get('/api/auth/me', requireAuth, (req, res) => {
 app.post('/api/auth/logout', requireAuth, (req, res) => {
   sessions.delete(req.token)
   res.json({ ok: true })
+})
+
+app.post('/api/admin/seed', async (_req, res) => {
+  try {
+    reloadDeployment()
+    await seedIfEmpty()
+    res.json({ ok: true, stats: await getStats() })
+  } catch (error) {
+    res.status(500).json({ error: error.message })
+  }
 })
 
 app.use((error, _req, res, _next) => {

@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react'
 import { api, sha256Bytes, shortHash, type ProvenanceRecord, type Stats } from './api'
+import { readContractAt, readRecord } from './web3'
+import { CONTRACT_ADDRESS, PUBLIC_MODE } from './config'
 
 type CheckState = { kind: 'idle' | 'checking' | 'found' | 'missing'; record?: ProvenanceRecord; error?: string }
 
@@ -38,6 +40,14 @@ function HeroVerifier({ onSignIn }: { onSignIn: () => void }) {
     if (!hash) return
     setState({ kind: 'checking' })
     try {
+      // In the public build there is no API, so the hero verifier reads the
+      // deployed registry directly from Sepolia.
+      if (PUBLIC_MODE) {
+        if (!CONTRACT_ADDRESS) throw new Error('The registry address is not configured for this build.')
+        const record = await readRecord(readContractAt(CONTRACT_ADDRESS), hash)
+        setState({ kind: 'found', record })
+        return
+      }
       const record = await api.verify(hash)
       setState({ kind: 'found', record })
     } catch (error) {
