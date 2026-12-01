@@ -222,7 +222,7 @@ export default function Web3Panel() {
 
         <section className="card" aria-labelledby="w3-contract">
           <div className="card-head"><h2 id="w3-contract">Contract</h2><span className="caption">Sepolia deployment</span></div>
-          <div className="app-field"><label htmlFor="w3-addr">VerifyAIRegistry address</label>
+          <div className="app-field"><label htmlFor="w3-addr">Registry contract address</label>
             <input id="w3-addr" value={address} onChange={(e) => setAddress(e.target.value.trim())} placeholder="0x… deployed on Sepolia" />
             <p className="hint">Paste the address from the deployment step or set VITE_CONTRACT_ADDRESS.</p>
           </div>

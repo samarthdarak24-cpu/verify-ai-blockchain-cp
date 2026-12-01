@@ -8,6 +8,8 @@
     "setup": "node scripts/start.mjs --setup-only",
     "start": "node scripts/start.mjs",
     "test": "npm --prefix contracts run test",
+    "verify:chain": "node backend/check-chain.mjs",
+    "verify:chain:sepolia": "node backend/check-chain.mjs --network sepolia",
     "compile": "npm --prefix contracts run compile",
     "deploy": "npm --prefix backend run deploy",
     "deploy:sepolia": "node backend/deploy-sepolia.mjs",

@@ -52,7 +52,7 @@ async function waitFor(url, label, attempts = 60) {
 }
 
 async function main() {
-  console.log('VerifyAI — bringing up the full stack')
+  console.log('ProofTrace — bringing up the full stack')
   await ensureDeps('contracts')
   await ensureDeps('frontend')
   await ensureDeps('backend')
@@ -90,7 +90,7 @@ async function main() {
   }
 
   console.log('\n────────────────────────────────────────────')
-  console.log('VerifyAI is ready')
+  console.log('ProofTrace is ready')
   console.log('  App      http://localhost:5173/')
   console.log('  Demo     http://localhost:5173/?demo=1#/app')
   console.log('  API      http://localhost:3001/api/health')
@@ -100,7 +100,7 @@ async function main() {
 }
 
 function shutdown() {
-  console.log('\nStopping VerifyAI services…')
+  console.log('\nStopping ProofTrace services…')
   for (const child of children) child.kill('SIGTERM')
   setTimeout(() => process.exit(0), 500)
 }

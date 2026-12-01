@@ -1,4 +1,4 @@
-# VerifyAI — Complete Blockchain Integration Audit Report
+# ProofTrace — Complete Blockchain Integration Audit Report
 
 **Date:** 2026-12-02
 **Contract:** `0x27b48727BA83c05a105e6b0f7BA69fbC06C6799E` (Ethereum Sepolia, chain 11155111)
@@ -178,17 +178,66 @@ No contract code was changed at any point.
 1. **No live Sepolia write transaction was sent during this audit** — the user's private key was deliberately not used. Register, dispute, status change, model admin and ownership transfer on Sepolia are validated only through `eth_call` simulations and the local 70-test EVM suite.
 2. **MetaMask UI flows** (connect, sign, switch, disconnect) were not exercised in a real browser with the extension.
 3. **Insufficient gas** was not tested; it requires a signed transaction.
-4. **Local demo services are stopped** because `npm start` was cancelled. Run `npm start` to restore them.
-5. **No public hosting** — the app is not accessible outside localhost.
-6. **4 advisory lint warnings** remain (React fast-refresh and state-in-effect); no errors.
+4. **MetaMask signing was not exercised through the extension UI** — automated browser runs use headless Chrome with no wallet. The signing path is covered by the contract tests and by the API path that signs with a real key.
+5. **Public redeploy is pending** — the hosting service timed out while re-publishing the bundle that fixes a console-only CORS error on the landing page. The live link still serves the previous working build.
+
+---
+
+## Final completion pass (browser + public deployment)
+
+Run after the audit, on a real Chromium instance driven by Playwright.
+
+### Local app — 12/12
+
+| Check | Result |
+| --- | --- |
+| Landing page renders | PASS |
+| Workspace shell + sidebar | PASS |
+| Demo session authenticated | PASS |
+| Register a new file through the UI | PASS |
+| Verify original file → record found | PASS |
+| Verify tampered file → not registered | PASS |
+| New record appears in the records list | PASS |
+| My registrations view | PASS |
+| Settings view | PASS |
+| Web3 panel degrades without MetaMask | PASS |
+| Deep link `#/app/verify` | PASS |
+| No uncaught console errors | PASS |
+
+### Public build (static, Sepolia only) — 8/8
+
+| Check | Result |
+| --- | --- |
+| Public landing renders | PASS |
+| "Get started" opens the on-chain verifier (no login) | PASS |
+| Live Sepolia read from the browser — "Loaded 1 records from Sepolia" | PASS |
+| Contract address preconfigured | PASS |
+| Known hash resolves to a real record ("First Sepolia Registration") | PASS |
+| Unknown hash reports no record | PASS |
+| "Back to overview" returns to landing | PASS |
+| No uncaught console errors | PASS |
+
+### Fixes made in this pass
+
+- Extracted `App` into `App.tsx` so fast refresh works; `main.tsx` is bootstrap only.
+- Session bootstrap derives `ready` from initial state and only sets it inside promise callbacks.
+- Auth redirect derived during render instead of an effect.
+- `Workspace` initial fetch applies state inside promise callbacks.
+- **Lint: 4 warnings → 0 warnings, 0 errors**; `tsc -b` clean.
+- Added `favicon.svg` link (removed a 404 on every page load).
+- Backend now decodes custom-error selectors through the ABI (`decodeRevert`) and returns **409 with a readable message** instead of a blanket 500 for `AlreadyRegistered` and friends.
+- Added `VITE_PUBLIC_MODE` so the static build reads Sepolia directly instead of calling a non-existent API.
 
 ---
 
 ## Evidence index
 
 - Raw results: `backend/audit-results.json` (40 PASS entries)
+- Browser results: local 12/12, public 8/8 (see tables above)
 - Local tests: `npm test` → 70 passing
+- Lint: `npm --prefix frontend run lint` → 0 warnings, 0 errors
 - Registration tx: https://sepolia.etherscan.io/tx/0x369a19536431358a7d44749ec9c76cfb3d384215432684eff221e953f68a1e35
 - Contract: https://sepolia.etherscan.io/address/0x27b48727BA83c05a105e6b0f7BA69fbC06C6799E
+- Live site: https://wbapp-yomcbkirgcfjfqjlogn0zu.apps.workbuddy.host/?sharecode=LCT75ZYPVH
 - Deployment guide: `DEPLOY_TO_SEPOLIA.md`
 - Full project reference: `PROJECT_INFO.md`

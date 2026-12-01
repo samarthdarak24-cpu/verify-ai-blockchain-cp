@@ -1,6 +1,8 @@
-# VerifyAI
+# ProofTrace
 
 > **Full project documentation:** see [`PROJECT_INFO.md`](PROJECT_INFO.md) — architecture, contract reference, API endpoints, frontend screens, verified state and viva answers.
+>
+> **Proving it works:** see [`BLOCKCHAIN_CHECKLIST.md`](BLOCKCHAIN_CHECKLIST.md) — a 26-point, copy-pasteable checklist that verifies every blockchain layer, plus `npm run verify:chain` for a 33-check automated proof.
 
 On-chain provenance registry for AI-generated and human-created digital content. The browser hashes a file with SHA-256, and the fingerprint plus declared provenance is written to a Solidity contract on Ethereum. The original file never leaves the device.
 
@@ -24,10 +26,30 @@ npm install --prefix frontend
 
 npm start          # chain + deploy + API + frontend, all in one command
 npm test           # 70 Solidity/TypeScript contract tests
+npm run verify:chain          # 33 read-only on-chain checks (local chain)
+npm run verify:chain:sepolia  # the same 33 checks against the live Sepolia registry
 npm run reset      # restore a clean 9-record demo state
 ```
 
 Open http://localhost:5173/ and use `?demo=1#/app` to enter the dashboard directly.
+
+## Public deployment (no backend)
+
+The same frontend also ships as a static build that talks to Sepolia directly — no Express API, no local chain, no server of any kind:
+
+```bash
+npm run build:public     # vite build --mode public → frontend/dist
+```
+
+| What | Value |
+| --- | --- |
+| Live URL | https://wbapp-yomcbkirgcfjfqjlogn0zu.apps.workbuddy.host/?sharecode=LCT75ZYPVH |
+| Registry contract | `0x27b48727BA83c05a105e6b0f7BA69fbC06C6799E` on Sepolia (11155111) |
+| Mode | Read-only on-chain verifier — hashes a file in the browser, reads the record from the contract |
+| Build config | `frontend/.env.public` (`VITE_PUBLIC_MODE=1`) |
+| Hosting config | `frontend/vercel.json`, `frontend/netlify.toml`, `frontend/public/_redirects` |
+
+In public mode the demo workspace (login, server-held wallets, 9 seeded records) is replaced by the Web3 panel, because those features depend on the local API. Verification, contract reads and MetaMask-signed registration behave exactly as they do locally.
 
 ## Deploying to Sepolia for a live demo
 
@@ -90,7 +112,7 @@ Do **not** use a wallet holding real funds, and never commit a private key.
 ```
 contracts/   Solidity source, Ignition module, 70 tests, Hardhat config
 frontend/    React app, Web3 wallet screen, CSS design system
-backend/     Express API, local deployment, demo seeding, Sepolia deploy script
+backend/     Express API, local deployment, demo seeding, Sepolia deploy script, check-chain.mjs
 scripts/     One-command start and reset
 assets/      Credited archival images used on the landing page
 ```

@@ -1,5 +1,7 @@
 import { BrowserProvider, Contract, ethers, Interface, JsonRpcProvider, type ContractRunner } from 'ethers'
-import artifact from '../../contracts/artifacts/contracts/VerifyAIRegistry.sol/VerifyAIRegistry.json'
+// Only the ABI is needed in the browser. Importing the named export lets the
+// bundler drop the rest of the artifact (contract name, bytecode, AST).
+import { abi as registryAbi } from '../../contracts/artifacts/contracts/VerifyAIRegistry.sol/VerifyAIRegistry.json'
 import type { ProvenanceRecord } from './api'
 
 type Eip1193 = {
@@ -36,7 +38,7 @@ export const SEPOLIA_PARAMS = {
 /** Static network avoids ethers' network auto-detection on public RPCs. */
 export const readProvider = new JsonRpcProvider(SEPOLIA_READ_RPC, SEPOLIA_CHAIN_ID, { staticNetwork: true })
 
-const errorInterface = new Interface(artifact.abi)
+const errorInterface = new Interface(registryAbi)
 
 /** Decode a Solidity custom error from raw revert data. */
 export function decodeRevert(data: unknown): string | null {
@@ -117,7 +119,7 @@ export async function switchToSepolia(): Promise<number> {
 
 export function contractAt(address: string, runner: ContractRunner): Contract {
   if (!/^0x[0-9a-fA-F]{40}$/.test(address)) throw new Error('Enter a valid 0x contract address.')
-  return new Contract(address, artifact.abi, runner)
+  return new Contract(address, registryAbi, runner)
 }
 
 /** Contract bound to the dedicated read-only provider. Used for all queries. */

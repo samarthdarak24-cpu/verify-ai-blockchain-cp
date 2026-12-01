@@ -1,6 +1,6 @@
-# VerifyAI Smart Contracts
+# ProofTrace Smart Contracts
 
-VerifyAI is an on-chain provenance registry for AI-generated and human-created content. Only SHA-256 hashes and declared metadata are stored on-chain.
+ProofTrace is an on-chain provenance registry for AI-generated and human-created content. Only SHA-256 hashes and declared metadata are stored on-chain.
 
 ## Project Structure
 

@@ -1,4 +1,4 @@
-# VerifyAI: required connections and exact order
+# ProofTrace: required connections and exact order
 
 Use the following sequence to register and verify content successfully.
 
@@ -6,7 +6,7 @@ Use the following sequence to register and verify content successfully.
 
 1. Install MetaMask in your browser.
 2. Create or unlock your wallet.
-3. In the VerifyAI app, click the Connect Wallet button.
+3. In the ProofTrace app, click the Connect Wallet button.
 4. Approve the wallet connection request in MetaMask.
 
 This connects the front-end to your browser wallet so it can read your account and submit blockchain transactions.
@@ -138,9 +138,9 @@ If no record exists, the app shows a not found message.
 
 To register and verify content, the app depends on these connections:
 
-- Browser wallet connection: MetaMask ↔ VerifyAI app
+- Browser wallet connection: MetaMask ↔ ProofTrace app
 - Wallet to blockchain connection: MetaMask ↔ Sepolia (or local Hardhat)
-- Frontend to contract connection: VerifyAI app ↔ deployed `VerifyAIRegistry`
+- Frontend to contract connection: ProofTrace app ↔ deployed `VerifyAIRegistry`
 - File hash generation: browser Web Crypto API ↔ uploaded file
 - On-chain verification: app ↔ contract read functions
 

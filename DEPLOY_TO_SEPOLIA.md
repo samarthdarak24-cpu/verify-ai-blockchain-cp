@@ -1,4 +1,4 @@
-# Deploy VerifyAI to a Real Blockchain (Ethereum Sepolia)
+# Deploy ProofTrace to a Real Blockchain (Ethereum Sepolia)
 
 This guide takes you from the local demo to a **real public blockchain**. After finishing, your professor can open the app, connect **MetaMask**, register a file, and see the transaction on **Sepolia Etherscan**.
 
@@ -184,7 +184,7 @@ In MetaMask:
 Open a terminal in the project folder:
 
 ```bash
-cd "C:/Users/darak/Downloads/blockchain cp/VerifyAI"
+cd "C:/Users/darak/Downloads/blockchain cp/ProofTrace"
 ```
 
 Set the variables **in that same terminal session**:

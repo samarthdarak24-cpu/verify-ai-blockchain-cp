@@ -478,6 +478,6 @@ app.use((error, _req, res, _next) => {
 await seedIfEmpty()
 
 app.listen(PORT, () => {
-  console.log(`VerifyAI API listening on http://localhost:${PORT}`)
+  console.log(`ProofTrace API listening on http://localhost:${PORT}`)
   console.log(`Contract: ${deployment.address}`)
 })

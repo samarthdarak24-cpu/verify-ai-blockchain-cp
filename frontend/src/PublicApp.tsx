@@ -12,7 +12,7 @@ export default function PublicApp({ onBack }: { onBack: () => void }) {
         <aside className="sidebar">
           <div className="sidebar-head">
             <span className="mark" aria-hidden="true">V</span>
-            <span className="name">VerifyAI</span>
+            <span className="name">ProofTrace</span>
           </div>
           <div className="scope"><span className="dot" /> Ethereum Sepolia</div>
 

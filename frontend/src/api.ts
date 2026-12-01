@@ -59,7 +59,7 @@ export type Report = {
 }
 
 const BASE = import.meta.env.VITE_API_URL ?? 'http://localhost:3001'
-const TOKEN_KEY = 'verifyai.session'
+const TOKEN_KEY = 'prooftrace.session'
 
 export function getToken(): string | null {
   return localStorage.getItem(TOKEN_KEY)

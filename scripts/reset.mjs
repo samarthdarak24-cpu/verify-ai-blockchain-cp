@@ -15,7 +15,7 @@ function runOnce(label, command, args, cwd) {
 }
 
 async function main() {
-  console.log('Resetting VerifyAI to a clean demo state')
+  console.log('Resetting ProofTrace to a clean demo state')
   console.log('A fresh registry contract is deployed; the API reloads its address automatically.')
 
   await runOnce('deploy fresh VerifyAIRegistry', 'npm', ['run', 'deploy', '--', '--force'], path.join(root, 'backend'))

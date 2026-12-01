@@ -468,7 +468,7 @@ export default function Workspace({ initialView, user, stats, health, onSignOut,
 
   const nav = (extra = '') => (
     <>
-      <div className="sidebar-head"><span className="mark" aria-hidden="true">V</span><span className="name">VerifyAI</span></div>
+      <div className="sidebar-head"><span className="mark" aria-hidden="true">P</span><span className="name">ProofTrace</span></div>
       <div className="scope"><span className="dot" /> Local verification chain</div>
       <p className="nav-group-label">Workspace</p>
       <nav className="nav-list" aria-label="Workspace navigation">
@@ -492,7 +492,7 @@ export default function Workspace({ initialView, user, stats, health, onSignOut,
         <aside className="sidebar">{nav()}</aside>
         <div className="canvas">
           <div className="mobile-bar">
-            <div className="who"><span className="avatar">{user?.name?.slice(0, 1).toUpperCase() ?? '?'}</span>{user?.name ?? 'VerifyAI'}</div>
+            <div className="who"><span className="avatar">{user?.name?.slice(0, 1).toUpperCase() ?? '?'}</span>{user?.name ?? 'ProofTrace'}</div>
             <button type="button" className="mobile-menu-btn" onClick={() => setMenuOpen((v) => !v)} aria-label="Toggle navigation"><Icon name="list" /></button>
           </div>
           {menuOpen && <div className="sheet"><nav className="nav-list" aria-label="Workspace navigation">{NAV.map((item) => (

@@ -163,7 +163,7 @@ export default function Landing({ onNavigate }: { onNavigate: (route: string) =>
     <div className="marketing">
       <header className="shell nav">
         <a className="wordmark" href="#/" onClick={(e) => go(e, '/')}>
-          <span className="mark" aria-hidden="true">V</span> VerifyAI
+          <span className="mark" aria-hidden="true">P</span> ProofTrace
         </a>
         <nav className="nav-links" aria-label="Main navigation">
           <a href="#/how-it-works" onClick={(e) => go(e, '/#how-it-works')}>How it works</a>
@@ -176,8 +176,9 @@ export default function Landing({ onNavigate }: { onNavigate: (route: string) =>
       <main>
         <section className="shell hero" aria-labelledby="hero-title">
           <div className="hero-copy">
+            <p className="tagline">Trust the origin. Trace every change.</p>
             <h1 id="hero-title">Prove where it came from.</h1>
-            <p className="lead">VerifyAI fingerprints your files and seals their origin on-chain. The file itself never leaves your device.</p>
+            <p className="lead">ProofTrace fingerprints your files and seals their origin on-chain. The file itself never leaves your device.</p>
             <div className="actions">
               <button type="button" className="btn btn-accent" onClick={() => onNavigate('/login')}>Start verifying</button>
               <a className="btn btn-outline" href="#/how-it-works" onClick={(e) => go(e, '/#how-it-works')}>See how it works</a>
@@ -258,7 +259,7 @@ export default function Landing({ onNavigate }: { onNavigate: (route: string) =>
           <h2 id="faq-title" className="reveal">Questions this answers.</h2>
           <div className="faq-grid">
             <div className="faq-list">
-              <div className="faq-item reveal"><h3>Does VerifyAI upload my file?</h3><p>No. The SHA-256 digest is computed in your browser. Only the hash and the metadata you declare are written to the chain.</p></div>
+              <div className="faq-item reveal"><h3>Does ProofTrace upload my file?</h3><p>No. The SHA-256 digest is computed in your browser. Only the hash and the metadata you declare are written to the chain.</p></div>
               <div className="faq-item reveal"><h3>What proves the file has not changed?</h3><p>A single changed byte produces a different digest. If the hash you recompute matches the sealed record, the file is identical to the one that was registered.</p></div>
               <div className="faq-item reveal"><h3>Can someone claim a human work as AI-generated?</h3><p>Provenance is a declaration by the creator, not a judgement by the chain. What the chain guarantees is that the declaration has not been silently altered since it was sealed.</p></div>
               <div className="faq-item reveal"><h3>Where does the record live?</h3><p>On a local verification chain in this running instance. Sign in to register your own records and see them appear in the dashboard.</p></div>
@@ -280,13 +281,14 @@ export default function Landing({ onNavigate }: { onNavigate: (route: string) =>
           <div className="closing-band reveal">
             <h2 id="close-title">Your work has an origin. Seal it.</h2>
             <p>Sign in, register a file, and give it a record that can be checked by anyone who has the same bytes.</p>
-            <button type="button" className="btn" onClick={() => onNavigate('/login')}>Sign in to VerifyAI</button>
+            <button type="button" className="btn" onClick={() => onNavigate('/login')}>Sign in to ProofTrace</button>
           </div>
         </section>
       </main>
 
       <footer className="shell">
-        <div className="foot-name">VerifyAI</div>
+        <div className="foot-name">ProofTrace</div>
+        <p className="foot-tagline">Trust the origin. Trace every change.</p>
         <div className="foot-meta"><span>Content provenance registry</span><span>Local verification chain · {stats?.blockNumber ?? '—'} blocks</span></div>
         <p className="credits">
           Pictures: <a href="https://commons.wikimedia.org/wiki/File:Parchment_Document_and_Seal_of_Philip_of_Alsace,_Count_of_Flanders_(1168%E2%80%9391)_and_of_Vermondois_(1155%E2%80%9391)_MET_54698.jpg" target="_blank" rel="noreferrer">Parchment Document and Seal of Philip of Alsace</a>, CC0, via Wikimedia Commons; <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%E2%84%96_290228_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D0%BA%D0%B0%D1%81%D1%81%D1%8B._%D0%A1._8%E2%80%939--moneymuseum-by.jpg" target="_blank" rel="noreferrer">Petrograd Savings Bank passbook, 1912–1916</a>, public domain, via Wikimedia Commons.

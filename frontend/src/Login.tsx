@@ -20,7 +20,7 @@ export default function Login({ onSignedIn, onBack, stats }: {
     setError('')
     try {
       const { token } = await api.login(name.trim())
-      localStorage.setItem('verifyai.session', token)
+      localStorage.setItem('prooftrace.session', token)
       onSignedIn()
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Sign in failed.')
@@ -33,7 +33,7 @@ export default function Login({ onSignedIn, onBack, stats }: {
     <div className="marketing login-page">
       <div className="login-left">
         <a className="wordmark" href="#/" onClick={(e) => { e.preventDefault(); onBack() }}>
-          <span className="mark" aria-hidden="true">V</span> VerifyAI
+          <span className="mark" aria-hidden="true">P</span> ProofTrace
         </a>
         <div className="login-statement">
           <h1>Every file has an origin.</h1>
@@ -44,7 +44,7 @@ export default function Login({ onSignedIn, onBack, stats }: {
 
       <div className="login-right">
         <form className="login-form" onSubmit={submit}>
-          <h2>Sign in to VerifyAI</h2>
+          <h2>Sign in to ProofTrace</h2>
           <p className="sub">No password, no account to verify. A name is enough to create your local wallet.</p>
 
           <div className="field">

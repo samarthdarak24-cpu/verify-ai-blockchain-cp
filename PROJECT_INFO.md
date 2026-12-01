@@ -1,4 +1,4 @@
-# VerifyAI — Complete Project Information
+# ProofTrace — Complete Project Information
 
 > On-chain provenance registry for AI-generated and human-created digital content.
 > A file is hashed in the browser with SHA-256; only the 32-byte fingerprint and declared provenance are written to an Ethereum smart contract. The original file never leaves the device.
@@ -9,9 +9,9 @@
 
 | Item | Detail |
 | --- | --- |
-| Project name | VerifyAI |
-| Repository | `C:/Users/darak/Downloads/blockchain cp/VerifyAI` |
-| Upstream | https://github.com/shrishantjadhav/VerifyAI |
+| Project name | ProofTrace |
+| Repository | `C:/Users/darak/Downloads/blockchain cp/ProofTrace` |
+| Upstream | https://github.com/shrishantjadhav/ProofTrace |
 | Domain | Blockchain / content provenance / AI authenticity |
 | Core idea | Proof-of-existence instead of statistical AI detection |
 | Contract | `VerifyAIRegistry` (Solidity 0.8.28, OpenZeppelin `Ownable2Step`) |
@@ -35,7 +35,7 @@
 - Storing media files on-chain is prohibitively expensive and violates creator privacy.
 
 ### Solution
-VerifyAI uses the blockchain as an **immutable provenance registry**:
+ProofTrace uses the blockchain as an **immutable provenance registry**:
 
 1. The browser computes SHA-256 over the exact file bytes → a unique 32-byte fingerprint.
 2. The creator declares provenance: AI-generated / AI-assisted / human-created, model name, model version, timestamp.
@@ -93,7 +93,7 @@ Both execute the same Solidity bytecode with real EVM transactions.
 ## 5. Repository structure
 
 ```
-VerifyAI/
+ProofTrace/
 ├── contracts/
 │   ├── contracts/VerifyAIRegistry.sol      Solidity source (451 lines)
 │   ├── ignition/modules/                   Hardhat Ignition deploy module
@@ -287,3 +287,35 @@ It proves the signed declaration has not changed since registration. Provenance 
 - Sepolia deployment requires the user's own RPC endpoint and a funded test wallet; no credentials are shipped with the repo.
 - The slide line "Tailwind CSS" is stale — the shipped UI uses a custom CSS design system.
 - Records are keyed by exact file bytes; a one-byte edit produces a new hash. Lineage is manual through `parentHash`.
+- The public static build is **read-only**: it verifies and lists records from Sepolia, but registering requires the MetaMask signer, so it only works in a browser that has the extension.
+- The MetaMask signing path has been exercised only through the contract and the API, not through the extension UI — automated browser runs have no wallet installed.
+
+---
+
+## 13. Public deployment
+
+A second, backend-free build ships the same UI as a static site:
+
+```bash
+npm run build:public      # frontend/dist, VITE_PUBLIC_MODE=1
+```
+
+| Item | Value |
+| --- | --- |
+| Live URL | https://wbapp-yomcbkirgcfjfqjlogn0zu.apps.workbuddy.host/?sharecode=LCT75ZYPVH |
+| Contract | `0x27b48727BA83c05a105e6b0f7BA69fbC06C6799E` (Sepolia, 11155111) |
+| RPC used by the browser | `https://ethereum-sepolia-rpc.publicnode.com` |
+| Read path | `JsonRpcProvider` → `exists()` / `getRecord()` / `getStats()` — no wallet, no server |
+| Write path | MetaMask only (EIP-1193), if installed |
+
+### How `VITE_PUBLIC_MODE` changes behaviour
+
+| Area | Local mode | Public mode |
+| --- | --- | --- |
+| Landing hero verifier | `POST /api/verify` | `readRecord()` against Sepolia |
+| Landing headline stats | `GET /api/stats` | `readStats()` against Sepolia |
+| "Get started" | Login screen | On-chain verifier shell (`PublicApp.tsx`) |
+| Session bootstrap | token + `GET /api/auth/me` | skipped entirely |
+
+Hosting files included: `frontend/vercel.json`, `frontend/netlify.toml`, `frontend/public/_redirects`. The app uses hash routing, so the rewrite rules are only a safety net for the root document.
+
